@@ -17,10 +17,14 @@ def sub():
     a = int(input("a: "))
     b = int(input("b: "))
     return a*b
+def poow():
+    a = int(input("a: "))
+    b = int(input("b: "))
+    return a ** b
 while True:
 
 
-    znak = input("чё надо?\n 1:a+b \n 2:a-b \n 3:a/b \n 4:a*b \n 5:уйти \n")
+    znak = input("чё надо?\n 1:a+b \n 2:a-b \n 3:a/b \n 4:a*b \n 5:a**b \n 6:уйти \n")
     if znak == "2":
         print(mue())
     elif znak == "1":
@@ -30,6 +34,8 @@ while True:
     elif znak == "4":
         print(sub())
     elif znak == "5":
+        print(poow())
+    elif znak == "6":
         print("пока")
         break
     else:
